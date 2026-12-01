@@ -1,0 +1,11 @@
+{
+ "id": "v20261201161635",
+ "tema": "O elevador parou num andar que não existe",
+ "estilo": "curio",
+ "titulo": "",
+ "legenda": "",
+ "falas": [],
+ "criado": "2026-12-01T16:20:19",
+ "status": "erro",
+ "erro": "historia: A cota grátis da IA do Google acabou por hoje nessa chave. Tente de novo mais tarde (ela renova todo dia) ou crie outra chave no Google AI Studio."
+}
